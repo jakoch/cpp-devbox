@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-11-22",
+    "tags": {
+      "bookworm": {
+        "base": "bookworm-20261122",
+        "with-vulkansdk": "bookworm-with-vulkansdk-20261122"
+      },
+      "forky": {
+        "base": "forky-20261122",
+        "with-vulkansdk": "forky-with-vulkansdk-20261122"
+      },
+      "trixie": {
+        "base": "trixie-20261122",
+        "with-vulkansdk": "trixie-with-vulkansdk-20261122"
+      },
+      "unstable": {
+        "base": "unstable-20261122",
+        "with-vulkansdk": "unstable-with-vulkansdk-20261122"
+      }
+    }
+  },
+  {
     "date": "2026-11-15",
     "tags": {
       "bookworm": {
@@ -211,27 +232,6 @@
       "unstable": {
         "base": "unstable-20260906",
         "with-vulkansdk": "unstable-with-vulkansdk-20260906"
-      }
-    }
-  },
-  {
-    "date": "2026-08-30",
-    "tags": {
-      "bookworm": {
-        "base": "bookworm-20260830",
-        "with-vulkansdk": "bookworm-with-vulkansdk-20260830"
-      },
-      "forky": {
-        "base": "forky-20260830",
-        "with-vulkansdk": "forky-with-vulkansdk-20260830"
-      },
-      "trixie": {
-        "base": "trixie-20260830",
-        "with-vulkansdk": "trixie-with-vulkansdk-20260830"
-      },
-      "unstable": {
-        "base": "unstable-20260830",
-        "with-vulkansdk": "unstable-with-vulkansdk-20260830"
       }
     }
   }
